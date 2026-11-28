@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>HireSmart for TalentBridge: Tasks 1 to 8</title>
+<style>
+:root{--bg:#f4f6f8;--fg:#14213d;--mut:#556070;--pan:#fff;--ln:#d8dee6;--ac:#0b7a75;--wn:#b45309;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1720;--fg:#e8edf3;--mut:#9aa8b8;--pan:#16212c;--ln:#2b3948;--ac:#4fc3bb;--wn:#f0a04b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1720;--fg:#e8edf3;--mut:#9aa8b8;--pan:#16212c;--ln:#2b3948;--ac:#4fc3bb;--wn:#f0a04b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,nav,main,footer{max-width:900px;margin:0 auto;padding-left:20px;padding-right:20px}
+h1,h2,h3{font-family:"Iowan Old Style",Georgia,serif;line-height:1.2;margin:0}
+h1{font-size:clamp(30px,6vw,46px);padding-top:36px;max-width:16em}h2{font-size:26px;margin-bottom:10px}h3{font-size:18px;margin:22px 0 6px}
+p{margin:8px 0;max-width:68ch}.m{color:var(--mut);font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;padding-top:14px;padding-bottom:14px;font-size:14px}a{color:var(--ac)}
+section{padding:36px 0 8px;border-top:1px solid var(--ln)}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600}
+.b{display:grid;grid-template-columns:minmax(110px,170px) 1fr 52px;gap:8px;align-items:center;font-size:14px;margin:5px 0}.b span{display:block;height:14px;background:var(--ac);border-radius:3px;min-width:2px}.b.w span{background:var(--wn)}.b em{font-style:normal;text-align:right}
+.k{display:flex;flex-wrap:wrap;gap:12px 32px;margin:18px 0}.k div{min-width:120px}.k b{display:block;font:600 28px Georgia,serif}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.box{background:var(--pan);border:1px solid var(--ln);border-radius:8px;padding:16px}
+button,input,select{font:inherit;color:inherit}button{background:var(--ac);color:var(--bg);border:0;border-radius:6px;padding:8px 14px;cursor:pointer}button.t{background:none;color:var(--fg);border:1px solid var(--ln)}button.t[aria-pressed="true"]{border-color:var(--ac);color:var(--ac)}
+input[type=text],input[type=email],select{background:var(--bg);border:1px solid var(--ln);border-radius:6px;padding:8px;width:100%;box-sizing:border-box;margin:4px 0 10px}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--ln);border-radius:6px;padding:10px;font:13px/1.5 ui-monospace,monospace}
+#log p{padding:8px 10px;border-radius:6px;background:var(--bg);margin:6px 0}#log p.u{background:none;color:var(--mut)}
+details{border-bottom:1px solid var(--ln);padding:8px 0}summary{cursor:pointer;font-weight:600}
+ul{padding-left:20px;margin:6px 0}li{margin:3px 0}footer{padding-top:30px;padding-bottom:40px}
+</style></head><body>
+<header><h1>HireSmart for TalentBridge: from 500 applicants to 90 hires, and what the other 410 told us</h1>
+<p>A working summary of Tasks 1 to 8: the hiring problem, the redesign, the rollout, the content and the prototype. All candidate, survey and benchmark figures are simulated for this project.</p>
+<div class="k"><div><b>28.1</b><span class="m">days to hire (target 23)</span></div><div><b>78.9%</b><span class="m">offer acceptance (target 88%)</span></div><div><b>3.36</b><span class="m">satisfaction out of 5 (target 4.2)</span></div><div><b>11.1%</b><span class="m">early exits (target 7%)</span></div></div></header>
+<nav aria-label="Sections"><a href="#tasks">Task map</a><a href="#analysis">Tasks 1–2</a><a href="#benchmark">Task 3</a><a href="#redesign">Task 4</a><a href="#rollout">Task 5</a><a href="#content">Task 6</a><a href="#interview">Task 7</a><a href="#prototype">Task 8</a></nav>
+<main>
+<section id="tasks"><h2>Where each task stands</h2><div class="sc"><table><tr><th>Task</th><th>Focus</th><th>Status</th></tr>
+<tr><td>1</td><td>Kickoff and hiring problem analysis</td><td>500-candidate dataset and funnel baseline done</td></tr>
+<tr><td>2</td><td>Feedback analysis, themes, personas, journey</td><td>Survey (232) and feedback (178) datasets built; findings below</td></tr>
+<tr><td>3</td><td>Benchmarking and HR metrics</td><td>Benchmark workbook done; employers are fictional</td></tr>
+<tr><td>4</td><td>Process redesign and fairness rules</td><td>Done as a document with flowcharts, rules and checklists</td></tr>
+<tr><td>5</td><td>Rollout plan and client approval</td><td>Plan and budget drafted; HR Head review and change list pending</td></tr>
+<tr><td>6</td><td>Employer-brand content and job descriptions</td><td>Drafted below; peer review against fairness rules pending</td></tr>
+<tr><td>7</td><td>Interview kit, FAQ, AI ethics audit</td><td>Samples below; full 40-question FAQ, question bank, audit log pending</td></tr>
+<tr><td>8</td><td>Prototype, testing, presentation</td><td>Working demo below; Google Forms and Sheets build, PRD, slides, video pending</td></tr></table></div></section>
+
+<section id="analysis"><h2>Tasks 1 and 2: where candidates are lost and why</h2>
+<h3>Hiring funnel, 500 applicants</h3><div id="fun"></div>
+<h3>Hire rate by source (% of applicants hired)</h3><div id="src"></div>
+<h3>Survey scores out of 5 (232 responses; NPS −27)</h3><div id="sv"></div>
+<div class="g"><div><h3>Most common complaints</h3><div id="neg"></div></div><div><h3>Most common praise</h3><div id="pos"></div></div></div>
+<p class="m">Counts are comments mentioning each theme, out of 178.</p>
+<h3>Three personas</h3><div class="sc"><table><tr><th>Persona</th><th>Journey stage</th><th>Main pain</th><th>What fixes it</th></tr>
+<tr><td>Ananya, the silent applicant</td><td>Screening and interview</td><td>Weeks of silence, no rejection mail</td><td>48-hour feedback and automatic status updates</td></tr>
+<tr><td>Rohan, the cautious offer holder</td><td>Offer and notice period</td><td>Salary shared late; no contact while serving notice</td><td>Salary band upfront; contact every 2 weeks</td></tr>
+<tr><td>Meera, the new joiner</td><td>Onboarding and early tenure</td><td>Role differs from what was promised; no laptop on day one</td><td>Role preview, buddy, day-one readiness</td></tr></table></div></section>
+
+<section id="benchmark"><h2>Task 3: TalentBridge against three fictional employers</h2><div class="sc"><table id="bm"></table></div>
+<p>TalentBridge trails on every measure except hiring speed relative to the slowest employer, and the gap is widest on transparency and onboarding. The targets (23 days, 88%, 4.2 out of 5, 7%) close most of that gap.</p></section>
+
+<section id="redesign"><h2>Task 4: AI recommends, people decide</h2>
+<div class="g"><div><h3>AI-assisted</h3><ul><li>Resume parsing and identity redaction</li><li>Scoring against agreed criteria, with reason codes</li><li>Scheduling, reminders, status updates</li><li>Offer drafts and salary-band checks</li></ul></div>
+<div><h3>Human-only</h3><ul><li>Every rejection and borderline case</li><li>Interview scores and the hire decision</li><li>Compensation and exceptions</li><li>Complaints, accommodations, any judgement of “culture fit”</li></ul></div></div>
+<h3>Decision rules</h3><ul><li>Resume score: 70 or more advances, 50 to 69 goes to human review, below 50 is a recommended rejection a recruiter must confirm.</li><li>Weights: skills 40, relevant experience 30, achievements 20, training 10. College, age, gender, religion, caste, address and employment gaps are never scored.</li><li>Interviews: same scorecard per role, scored independently; 3.5 or more with no competency below 2 recommends hire.</li><li>Fairness check each month: selection-rate ratio of 0.8 or more at every stage.</li></ul></section>
+
+<section id="rollout"><h2>Task 5: 60-day rollout and ₹2,00,000 budget</h2>
+<div class="sc"><table><tr><th>Days</th><th>Phase and activities</th><th>Owner</th></tr>
+<tr><td>1–15</td><td>Foundation: agree criteria, scorecards and salary bands; banned-question list; candidate notice and consent; SLAs; privacy impact assessment</td><td>HR Head, recruiting lead, legal</td></tr>
+<tr><td>16–30</td><td>Pilot setup: redaction and AI scoring on two roles, self-scheduling, careers page, Ask HR; train recruiters and interviewers</td><td>HireSmart team, IT</td></tr>
+<tr><td>31–45</td><td>Pilot run: live hiring on the two roles; weekly bias and quality audit; fix issues</td><td>Recruiting lead, hiring managers</td></tr>
+<tr><td>46–60</td><td>Review and scale: results against targets, HR Head review, written change list, approved plan, extend to more roles</td><td>HR Head, HireSmart team</td></tr></table></div>
+<h3>Budget</h3><div id="bud"></div>
+<p class="m">Allocation is a proposal for client approval. Total ₹2,00,000.</p>
+<div class="g"><div><h3>Training</h3><ul><li>Recruiters: scorecards, redaction, reason codes, banned questions</li><li>Interviewers: structured interviews, independent scoring, calibration</li><li>Buddies and managers: day-one readiness, 30-60-90 check-ins</li></ul></div>
+<div><h3>Communication</h3><ul><li>Kickoff note from the HR Head to all hiring managers</li><li>Weekly pilot update to stakeholders</li><li>Candidate notice about AI use and consent</li><li>Day 60 results summary</li></ul></div>
+<div><h3>Risks</h3><ul><li>Interviewers skip scorecards: escalate late scorecards</li><li>Biased AI scoring: redaction plus monthly audit</li><li>Privacy gaps: impact assessment before launch</li><li>Budget overrun: 12.5% contingency</li></ul></div></div>
+<h3>Client review and change list</h3><p>Status: pending the HR Head review. Fill this table after the live presentation.</p>
+<div class="sc"><table><tr><th>#</th><th>Feedback</th><th>Change made</th><th>Owner</th><th>Status</th></tr><tr><td>1</td><td>&nbsp;</td><td></td><td></td><td>Open</td></tr></table></div></section>
+
+<section id="content"><h2>Task 6: employer-brand content and job descriptions</h2>
+<h3>Four LinkedIn posts</h3><ul>
+<li><b>Hear back faster.</b> Every TalentBridge applicant gets an instant acknowledgement and a screening decision within 2 business days.</li>
+<li><b>Skills first.</b> We score resumes on skills and experience for the role. Names, photos and colleges stay out of the screening.</li>
+<li><b>Know before you apply.</b> Our job pages show the salary band, the must-have skills and every hiring step.</li>
+<li><b>Ready on day one.</b> Your laptop, access and a buddy are ready when you join, with check-ins at days 30, 60 and 90.</li></ul>
+<h3>New-joiner messages</h3><div class="sc"><table><tr><th>When</th><th>Message</th></tr>
+<tr><td>Day −7</td><td>Welcome. Here is your joining checklist, your manager’s name and what to expect on day one.</td></tr>
+<tr><td>Day 1</td><td>Your laptop and access are ready. Meet your buddy at the scheduled time.</td></tr>
+<tr><td>Day 7</td><td>How is your first week? Reply with anything that is unclear about your role or setup.</td></tr>
+<tr><td>Day 30</td><td>Your 30-day check-in is booked. Tell us what is working and what needs fixing.</td></tr></table></div>
+<h3>Job descriptions</h3><div id="jdt"></div><div class="box" id="jd"></div>
+<p class="m">Benefits and salary bands are placeholders until TalentBridge confirms them.</p></section>
+
+<section id="interview"><h2>Task 7: interview kit, FAQ and AI rules</h2>
+<h3>Sample question and scoring guide (Java Developer)</h3><p><b>Question:</b> Describe a service you built or fixed. How did you test it and what would you change?</p>
+<div class="sc"><table><tr><th>Score</th><th>Evidence</th></tr><tr><td>1</td><td>Cannot describe their own work or how it was tested</td></tr><tr><td>3</td><td>Clear description of the design and tests; some trade-offs named</td></tr><tr><td>5</td><td>Explains trade-offs, test strategy and measurable results, with specific improvements</td></tr></table></div>
+<h3>FAQ sample</h3><div id="faq"></div>
+<h3>Hand over to a human</h3><p>Complaints, harassment, health or accommodation needs, pay disputes, discrimination and legal questions are never answered by AI. The assistant flags the case to an HR partner and asks the person not to share sensitive details in chat.</p>
+<h3>AI usage guidelines</h3><ul><li>AI recommends; a person confirms every rejection and hire.</li><li>No face, voice, accent or social-media analysis, and no guessing protected traits.</li><li>Candidate data stays out of public AI tools; reason codes accompany every score.</li><li>Every override and dispute is logged and audited monthly.</li></ul></section>
+
+<section id="prototype"><h2>Task 8: working prototype</h2>
+<p>Nothing here is sent anywhere. It shows how the careers page, application, Ask HR and dashboard behave.</p>
+<h3>Careers page and application</h3><div class="g"><div class="box"><b>Open roles</b><ul><li>Java Developer</li><li>QA Engineer</li><li>Business Analyst</li></ul><p class="m">Steps: apply, screening in 2 business days, up to 3 interview rounds, decision in 48 hours, offer in 2 business days.</p></div>
+<div class="box"><label for="rl">Role</label><select id="rl"><option>Java Developer</option><option>QA Engineer</option><option>Business Analyst</option></select><label for="nm">Name</label><input type="text" id="nm" autocomplete="off"><label for="em">Email</label><input type="email" id="em" autocomplete="off"><p><input type="checkbox" id="cs"> <label for="cs">I agree to AI-assisted screening with human review.</label></p><button id="ap">Apply</button><pre id="ack" hidden></pre></div></div>
+<h3>Ask HR</h3><div class="box"><div id="log" aria-live="polite"><p>Ask about applications, interviews, salary, documents or onboarding.</p></div><input type="text" id="q" placeholder="Type a question" aria-label="Question"><button id="go">Ask HR</button></div>
+<h3>Hiring dashboard</h3><div id="dash"></div>
+<h3>Dummy resume scoring</h3><div class="box" id="sc"></div></section>
+</main>
+<footer class="m">HireSmart project, TalentBridge Technologies. Simulated data. Prepared 28 November 2026.</footer>
+<script>
+const $=s=>document.querySelector(s);
+const bars=(id,rows,max,fmt,cls)=>{$(id).innerHTML=rows.map(r=>`<div class="b ${cls||''}"><div>${r[0]}</div><span style="width:${r[1]/max*100}%"></span><em>${fmt?fmt(r[1]):r[1]}</em></div>`).join('')};
+const pc=v=>v+'%';
+bars('#fun',[['Applications',500],['Shortlisted',297],['Interviews cleared',123],['Offers made',114],['Offers accepted',90]],500);
+bars('#src',[['Company website',23.6],['Campus',23.3],['Naukri',20.4],['Indeed',17.9],['LinkedIn',16.9],['Referral',15.7],['Instahyre',14.8],['Agency',10.3]],25,pc);
+bars('#sv',[['Application ease',3.71],['Offer experience',3.59],['Interview',3.42],['Overall',3.36],['Communication',3.32],['Onboarding',3.17],['Transparency',3.12]],5);
+bars('#neg',[['Unclear role or salary',49],['Silence after interviews',46],['Interview quality',13],['Role not as promised',10],['Long process',9],['Offer problems',7]],63,null,'w');
+bars('#pos',[['Easy process',63],['Responsive recruiter',38],['Transparent',31],['Good interviews',28],['Good offer',14]],63);
+bars('#bud',[['Automation and scheduling tools',60],['AI screening and Ask HR setup',40],['Training',30],['Fairness and privacy review',25],['Contingency',25],['Careers page and content',20]],60,v=>'₹'+v+'k');
+const bm=[['Time to hire (days)',28.1,21,34,25],['Offer acceptance (%)',78.9,89,84,82],['Satisfaction (1–5)',3.36,4.3,4.5,3.9],['Communication (1–5)',3.32,4.4,4.4,3.8],['Onboarding (1–5)',3.17,4,4.5,3.6],['Early exits (%)',11.1,6.5,5.2,8.9],['Candidate NPS',-27.2,38,52,15]];
+$('#bm').innerHTML='<tr><th>Measure</th><th>TalentBridge</th><th>NovaTech</th><th>BrightPath</th><th>Zenith</th></tr>'+bm.map(r=>'<tr><td>'+r.join('</td><td>').replace('-27.2','−27.2')+'</td></tr>').join('');
+const jds={'Java Developer':{m:['Java 8 or later and object-oriented design','Spring Boot and REST APIs','SQL and one relational database','Git and unit testing','At least 2 years of relevant work'],n:['Microservices','Docker and CI/CD','Cloud basics','Messaging tools such as Kafka'],r:['Build and maintain services','Write and review tests and code','Document APIs','Work with the team in sprints']},
+'QA Engineer':{m:['Test design for functional and regression testing','API testing with Postman or similar','Clear defect reporting','SQL basics','At least 1 year of relevant work'],n:['Selenium or Playwright','CI integration','Performance testing basics'],r:['Write and run test cases','Automate regression checks','Report and track defects','Join sprint planning']},
+'Business Analyst':{m:['Requirements gathering and user stories','Acceptance criteria and process mapping','Stakeholder communication','Excel or SQL for data checks','At least 2 years of relevant work'],n:['Jira','BI tools','Domain knowledge','UAT coordination'],r:['Capture and document requirements','Map current and future processes','Coordinate with developers and testers','Support acceptance testing']}};
+const li=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+const showJd=k=>{const j=jds[k];$('#jd').innerHTML='<h3>'+k+'</h3><b>Responsibilities</b>'+li(j.r)+'<b>Must have</b>'+li(j.m)+'<b>Nice to have</b>'+li(j.n)+'<b>Benefits</b><p>To be confirmed by TalentBridge. The salary band is shown on this page before you apply.</p><b>Hiring steps</b><p>Apply, screening in 2 business days, up to 3 structured interviews, decision in 48 hours, offer in 2 business days.</p><p class="m">TalentBridge welcomes applicants of every gender, age, background and ability. Tell us about any adjustment you need and a person will respond. Experience requirements are minimums only.</p>';document.querySelectorAll('#jdt button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===k))};
+$('#jdt').innerHTML=Object.keys(jds).map(k=>'<button class="t">'+k+'</button> ').join('');
+document.querySelectorAll('#jdt button').forEach(b=>b.onclick=()=>showJd(b.textContent));showJd('Java Developer');
+const faq=[['How will I hear about my application?','You get an instant acknowledgement and a screening decision within 2 business days.'],['How many interview rounds are there?','Up to three, with the same scorecard for every candidate in a role.'],['Will I see the salary before applying?','Yes. Each role page shows the salary band.'],['Who can I talk to about a complaint?','A human HR partner. Use Ask HR and the case is passed on.']];
+$('#faq').innerHTML=faq.map(f=>'<details><summary>'+f[0]+'</summary><p>'+f[1]+'</p></details>').join('');
+$('#ap').onclick=()=>{const n=$('#nm').value.trim(),e=$('#em').value.trim(),a=$('#ack');a.hidden=false;if(!n||!e||!$('#cs').checked){a.textContent='Enter your name and email and tick the consent box to apply.';return}
+a.textContent='To: '+e+'\nSubject: We have received your application for '+$('#rl').value+'\n\nHi '+n+',\n\nThank you for applying. A recruiter will confirm the screening outcome within 2 business days. Your resume is scored on skills and experience only, and a person reviews every decision.\n\nTalentBridge Talent Team'};
+const rules=[[/complain|harass|discriminat|health|medical|sick|disab|pay dispute|salary dispute|unpaid|legal|abuse|grievance/,'This needs a person. I have flagged it for a human HR partner, who will reply within 2 business days. Please do not share sensitive details here.'],[/status|hear|update|reply/,'You get an instant acknowledgement and a screening decision within 2 business days.'],[/interview|round/,'There are up to three rounds. Every candidate for a role gets the same scorecard, and feedback follows within 48 hours.'],[/salary|pay|ctc|band/,'Each role page shows the salary band before you apply.'],[/document|photo|caste|religion|age|marital/,'Apply with a resume only. We do not ask for a photo, date of birth, caste, religion or marital status.'],[/ai|automat|bias/,'AI helps with parsing, scheduling and a first score. A recruiter confirms every rejection.'],[/onboard|laptop|join/,'Your laptop and access are targeted for day one, with a buddy and check-ins at days 30, 60 and 90.'],[/reapply|again/,'Yes, you can reapply.']];
+const ask=()=>{const t=$('#q').value.trim();if(!t)return;const l=t.toLowerCase(),r=rules.find(x=>x[0].test(l));$('#log').insertAdjacentHTML('beforeend','<p class="u"></p><p></p>');const p=$('#log').querySelectorAll('p');p[p.length-2].textContent='You: '+t;p[p.length-1].textContent=r?r[1]:'I do not have that answer, so I am passing it to the HR team.';$('#q').value=''};
+$('#go').onclick=ask;$('#q').onkeydown=e=>{if(e.key==='Enter')ask()};
+$('#dash').innerHTML='<div class="k"><div><b>28.1</b><span class="m">days to hire</span></div><div><b>18.0%</b><span class="m">applicant-to-hire rate</span></div><div><b>78.9%</b><span class="m">offer acceptance</span></div><div><b>10 of 90</b><span class="m">early exits</span></div></div><p class="m">Funnel: 500 applications, 297 shortlisted, 123 interviews cleared, 114 offers, 90 accepted.</p>';
+const dims=[['Skills match',40],['Relevant experience',30],['Achievements',20],['Training',10]];
+$('#sc').innerHTML=dims.map((d,i)=>'<label for="d'+i+'">'+d[0]+' (weight '+d[1]+')</label><input type="range" id="d'+i+'" min="0" max="100" value="60" style="width:100%">').join('')+'<p><b id="so"></b></p>';
+const sc=()=>{let s=0;dims.forEach((d,i)=>s+=d[1]*$('#d'+i).value/100);$('#so').textContent='Score '+Math.round(s)+': '+(s>=70?'recommend advance':s>=50?'human review queue':'recommend reject, recruiter confirms')};
+dims.forEach((d,i)=>$('#d'+i).oninput=sc);sc();
+</script></body></html>
